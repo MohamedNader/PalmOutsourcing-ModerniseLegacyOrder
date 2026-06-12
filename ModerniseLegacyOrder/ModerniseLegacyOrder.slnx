@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/ModerniseLegacyOrder.Core/">
+    <Project Path="ModerniseLegacyOrder.DTOs/ModerniseLegacyOrder.DTOs.csproj" />
+    <Project Path="ModerniseLegacyOrder.Handlers.Core/ModerniseLegacyOrder.Handlers.Core.csproj" />
+    <Project Path="ModerniseLegacyOrder.Services.Core/ModerniseLegacyOrder.Services.Core.csproj" />
+  </Folder>
+  <Folder Name="/ModerniseLegacyOrder.Infrastructure/" />
+  <Folder Name="/ModerniseLegacyOrder.Infrastructure/ModerniseLegacyOrder.Infrastructure.Runtime/">
+    <Project Path="ModerniseLegacyOrder.Infrastructure.DependencyResolution/ModerniseLegacyOrder.Infrastructure.DependencyResolution.csproj" />
+  </Folder>
+  <Folder Name="/ModerniseLegacyOrder.Service/">
+    <Project Path="ModerniseLegacyOrder.Handlers/ModerniseLegacyOrder.Handlers.csproj" />
+    <Project Path="ModerniseLegacyOrder.Services/ModerniseLegacyOrder.Services.csproj" />
+  </Folder>
+  <Folder Name="/ModerniseLegacyOrder.Service/Steps/">
+    <Project Path="ModerniseLegacyOrder.Steps/ModerniseLegacyOrder.Steps.csproj" />
+  </Folder>
+  <Project Path="ModerniseLegacyOrder.Xunit/ModerniseLegacyOrder.Xunit.csproj" />
+</Solution>
